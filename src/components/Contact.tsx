@@ -37,23 +37,7 @@ export default function Contact() {
               <FiGithub className="text-xl mr-1"></FiGithub>GitHub
             </div>
           </a>
-        </div>
 
-        <div className="flex max-[1023px]:justify-around mb-3 lg:justify-around lg:h-fit lg:w-1/2">
-          {!english && (
-            <a href="/Alberto Vargas Carneiro.pdf" download="Alberto Vargas Carneiro">
-              <div className="bg-purple-700 rounded-xl flex p-2 border border-black text-white">
-                <span>Baixar currículo</span>
-              </div>
-            </a>
-          )}
-          {english && (
-            <a href="/Alberto Vargas Carneiro English.pdf" download="Alberto Vargas Carneiro English">
-              <div className="bg-purple-700 rounded-xl flex p-2 border border-black text-white">
-                <span>Download CV</span>
-              </div>
-            </a>
-          )}
           <a
             href="https://www.linkedin.com/in/alberto-vargas-carneiro/" target="_blank"
             className="flex justify-center items-center"
@@ -64,6 +48,7 @@ export default function Contact() {
             </div>
           </a>
         </div>
+
       </div>
     </div>
   );
